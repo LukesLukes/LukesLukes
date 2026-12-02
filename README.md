@@ -19,9 +19,7 @@ Ao longo dos meus estudos, construí uma base sólida nas seguintes linguagens, 
 ### Linguagens e Frameworks
 * **Front-end:** HTML5, CSS, JavaScript e React.
 * **Back-end:** Python, Node.js e Java.
-
-### Bancos de Dados
-* **Relacional:** Fundamentos de MySQL.
+* **Banco de Dados:** MySQL e Maria DB.
 
 ### Ferramentas e Design
 * **Design de Interface/Prototipagem:** Figma.
